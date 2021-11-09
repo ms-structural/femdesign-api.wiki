@@ -2,17 +2,12 @@
 ## Questions
 If you have a question regarding the source code or anything FEM-Design API related create a new issue.
 
-### Creating an issue
 Start with going to `Issues` and click `New issue`
 
 ![new issue]()
 
-Give the issue a description that clearly explains the subject of your issue.
-Write your question.
-Add the label `question`.
-Sit back and wait for someone to answer!
+The `Title` of the new issue should clearly describe the topic of your question. Write your question in the comment field. The last step is to add a `Label` to your issue: here you should pick the `type:question` label. This will help us sort through the issues and assign them to the relevant person.
 
-### FAQ
-We aim to create an FAQ for this project so that we can guide new explorers!
+Now you can sit back and wait for someone to answer! 
 
  
