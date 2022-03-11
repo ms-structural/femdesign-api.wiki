@@ -1,8 +1,9 @@
 # Now-next-later
 
 ## Now
-* C# constructor
-* Results handling
+* General development (milestone [21.1.0](https://github.com/strusoft/femdesign-api/milestone/11)-[21.1.1](https://github.com/strusoft/femdesign-api/milestone/7), [21.2.1](https://github.com/strusoft/femdesign-api/milestone/5))
+* Results handling (milestone [21.2.0](https://github.com/strusoft/femdesign-api/milestone/6))
+* C# constructor 
 * Quality assurance
 
 ## Next
