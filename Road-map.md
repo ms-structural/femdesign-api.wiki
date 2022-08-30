@@ -1,7 +1,7 @@
 # Now-next-later
 
 ## Now
-* C# constructor (milestone [21.4.0](https://github.com/strusoft/femdesign-api/milestone/13))
+* Improved C# workflow (milestone [21.4.0](https://github.com/strusoft/femdesign-api/milestone/13))
 * Quality assurance
 
 ## Next
