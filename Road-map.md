@@ -6,9 +6,9 @@
 
 ## Next
 * Quality assurance improvements
-* Python package
 * Design parameters
 * Refactor core to CLR classes from XSD
 
 ## Later
 * BHoM adapter
+* Python package
