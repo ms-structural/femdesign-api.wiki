@@ -23,4 +23,4 @@ If your updates might break existing component graphs follow these steps:
 - Create a new Component with a new Guid and the new input/output parameters
 
 ## Removing obsolete components
-When updating the major version all obsolete components will be removed.
+When updating the major version all obsolete components should be removed.
