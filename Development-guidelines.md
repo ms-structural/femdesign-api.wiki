@@ -21,3 +21,6 @@ If your updates might break existing component graphs follow these steps:
 - Mark old component with postfix OBSOLETE in class name and file name.
 - Hide old component with public override GH_Exposure Exposure => GH_Exposure.hidden;
 - Create a new Component with a new Guid and the new input/output parameters
+
+## Removing obsolete components
+When updating the major version all obsolete components will be removed.
