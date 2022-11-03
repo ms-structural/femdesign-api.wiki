@@ -24,3 +24,32 @@ If your updates might break existing component graphs follow these steps:
 
 ## Removing obsolete components
 When updating the major version all obsolete components should be removed.
+
+# Check-List for release
+
+1. Run **Unit Tests** in VS
+2. Run the files in **GLOBAL TEST**
+3. Make sure to update `GlobalAssemblyInfo.cs` with the right Version Information
+
+    ```csharp
+    // GlobalAssemblyInfo.cs
+    [assembly: AssemblyVersion("21.5.0.0")]
+    [assembly: AssemblyFileVersion("21.5.0.0")]
+    ```
+
+4. Add Resources such as `Section/Material` to the project
+5. Open Configuration Manager in Visual Studio **Build -> Configuration Manager** and select **Release**
+6. **Build** Solution
+
+    The assemblies are now ready to be publish on Github and Food4Rhino.
+
+    > :warning: Dynamo Package will not be add on Dynamo Package Manager but the assembly will be available on Github!
+
+7. Merge the development branch to master
+8. Navigate to [https://github.com/strusoft/femdesign-api/releases](https://github.com/strusoft/femdesign-api/releases) and create a new draft release
+9. Specified a tag number (usually the Milestone Name. i.e. 21.5.0)
+10. Specify Target with **Master** as we have already merged the pull request
+11. Click Generate Release Notes
+12. Attach Grasshopper and Dynamo binaries
+13. Login in Food4Rhino with femdesign.api@strusoft.com account and publish
+14. Send NewsLetter
