@@ -28,7 +28,7 @@ When updating the major version all obsolete components should be removed.
 # Check-List for release
 
 1. Run **Unit Tests** in VS
-2. Run the files in **GLOBAL TEST**
+2. Run the files in [GLOBAL MODEL](https://strusoftgroup-my.sharepoint.com/:f:/g/personal/marco_pellegrino_strusoft_com/Ejb5NMaELnRMsnhF_HJhVPUBs6iqBVbbc7B-gItZmA4voQ?e=0Pjg4b)
 3. Make sure to update `GlobalAssemblyInfo.cs` with the right Version Information
 
     ```csharp
