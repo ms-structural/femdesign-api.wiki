@@ -37,7 +37,7 @@ When updating the major version all obsolete components should be removed.
     [assembly: AssemblyFileVersion("21.5.0.0")]
     ```
 
-4. Add Resources such as `Section/Material` to the project
+4. Add Resources such as `Sections`/`Materials` to the project
 5. Open Configuration Manager in Visual Studio **Build -> Configuration Manager** and select **Release**
 6. **Build** Solution
 
@@ -45,9 +45,9 @@ When updating the major version all obsolete components should be removed.
 
     > :warning: Dynamo Package will not be add on Dynamo Package Manager but the assembly will be available on Github!
 
-7. Merge the development branch to master
+7. Merge the milestone-branch to master
 8. Navigate to [https://github.com/strusoft/femdesign-api/releases](https://github.com/strusoft/femdesign-api/releases) and create a new draft release
-9. Specified a tag number (usually the Milestone Name. i.e. 21.5.0)
+9. Specify a tag number (usually the Milestone version. i.e. 21.5.0)
 10. Specify Target with **Master** as we have already merged the pull request
 11. Click Generate Release Notes
 12. Attach Grasshopper and Dynamo binaries
