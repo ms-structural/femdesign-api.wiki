@@ -15,7 +15,7 @@ When starting work on a specific issue in this milestone a new branch should be 
 
 # Grasshopper
 ## Updating existing components
-Updating existing Grasshopper components can be tricky - if not done properly even small changes will break component graphs that users have invested a lot of time creating. Note that even when only changing code inside the component the component might break users code.
+Updating existing Grasshopper components can be tricky - if not done properly even small changes will break component graphs that users have invested a lot of time creating. Note that even when only changing code inside the component the component might break user component graphs.
 
 If your updates might break existing component graphs follow these steps:
 - Mark old component with postfix OBSOLETE in class name and file name.
