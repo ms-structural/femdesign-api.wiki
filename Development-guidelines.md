@@ -67,4 +67,4 @@ Collect the `.dll`, `.gha` and icon.png in a folder and run the following comman
 
 5. `yak push <filename>`
 check if success
-6. yak search --all --prerelease fem-design_api
+6. `yak search --all --prerelease fem-design_api`
