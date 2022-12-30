@@ -59,9 +59,9 @@ When updating the major version all obsolete components should be removed.
 Collect the `.dll`, `.gha` and icon.png in a folder and run the following command
 
 1. `yak spec` to create the manifest.yml
-1.a Update the url
-2. `yak build --platform win`
-3. update the distribution tag part of the `filename`
-3. `yak push <filename>`
+2. Update the url
+3. `yak build --platform win`
+4. update the distribution tag part of the `filename`
+5. `yak push <filename>`
 check if success
-4. yak search --all --prerelease fem-design_api
+6. yak search --all --prerelease fem-design_api
