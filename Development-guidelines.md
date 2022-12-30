@@ -53,3 +53,14 @@ When updating the major version all obsolete components should be removed.
 12. Attach Grasshopper and Dynamo binaries
 13. Login in Food4Rhino with femdesign.api@strusoft.com account and publish
 14. Send NewsLetter
+
+# Publish to Package Manager
+
+Collect the .dll, .gha and icon.png in a folder and run the following command
+
+1. `yak spec` to create the manifest.yml
+2. `yak build --platform win`
+3. update the distribution tag part of the `filename`
+3. `yak push <filename>`
+check if success
+4. yak search --all --prerelease fem-design_api
