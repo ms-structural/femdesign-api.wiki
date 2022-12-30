@@ -61,7 +61,10 @@ Collect the `.dll`, `.gha` and icon.png in a folder and run the following comman
 1. `yak spec` to create the manifest.yml
 2. Update the url
 3. `yak build --platform win`
-4. update the distribution tag part of the `filename`
+4. Update the distribution tag part of the `filename`
+
+    rh6_35 => rh7
+
 5. `yak push <filename>`
 check if success
 6. yak search --all --prerelease fem-design_api
