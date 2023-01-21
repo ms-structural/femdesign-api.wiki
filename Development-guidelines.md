@@ -66,5 +66,11 @@ Collect the `.dll`, `.gha` and icon.png in a folder and run the following comman
     rh6_35 => rh7
 
 5. `yak push <filename>`
+
+> "C:\Program Files\Rhino 7\System\Yak.exe" push --source https://test.yak.rhino3d.com marmoset-1.0.0-rh6_18-any.yak
+
+> "C:\Program Files\Rhino 7\System\Yak.exe" search --source https://test.yak.rhino3d.com --all --prerelease marmoset
+
 check if success
+
 6. `yak search --all --prerelease fem-design_api`
