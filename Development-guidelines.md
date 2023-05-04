@@ -50,8 +50,8 @@ When updating the major version all obsolete components should be removed.
 9. Specify a tag number (usually the Milestone version. i.e. 21.5.0)
 10. Specify Target with **Master** as we have already merged the pull request
 11. Click Generate Release Notes
-12. Attach Grasshopper and Dynamo binaries
-13. Login in Food4Rhino with femdesign.api@strusoft.com account and publish
+12. Attach Grasshopper
+13. Publish to Package Manager
 14. Send NewsLetter
 
 # Publish to Package Manager
