@@ -56,7 +56,7 @@ When updating the major version all obsolete components should be removed.
 
 # Publish to Package Manager
 
-Collect the `.dll`, `.gha` and `icon.png` in a folder and run the following command
+Collect the `.dll`, `.gha`, `manifest.yml` and `icon.png` in a folder and run the following command
 
 1. `yak build`
 2. Update the distribution tag part of the `filename`
@@ -64,4 +64,4 @@ Collect the `.dll`, `.gha` and `icon.png` in a folder and run the following comm
     rh6_35 => rh7
     rh6_35 => rh8
 
-3. `yak push <filename>`
+3. `yak push <filename>.yak`
