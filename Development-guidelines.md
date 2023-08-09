@@ -52,7 +52,9 @@ When updating the major version all obsolete components should be removed.
 11. Click Generate Release Notes
 12. Attach Grasshopper
 13. Publish to [Package Manager](https://github.com/strusoft/femdesign-api/wiki/Development-guidelines#publish-to-package-manager)
-14. Send NewsLetter
+14. Publish to [Nuget](https://github.com/strusoft/femdesign-api/wiki/Development-guidelines#publish-to-nuget)
+
+15. Send NewsLetter
 
 # Publish to Package Manager
 
