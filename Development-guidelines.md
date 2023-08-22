@@ -70,5 +70,6 @@ Collect the `.dll`, `.gha`, `manifest.yml` and `icon.png` in a folder and run th
 
 # Publish to Nuget
 
+Open a terminal within FemDesign.Core folder and run the following:
 1. Run `nuget pack` (Requires `nuget.exe` in PATH)
 2. Run `nuget push <NUPKG>.nupkg <API_KEY> -Source https://api.nuget.org/v3/index.json`
