@@ -60,7 +60,7 @@ When updating the major version all obsolete components should be removed.
 
 Collect the `.dll`, `.gha`, `manifest.yml` and `icon.png` in a folder and run the following command
 
-1. `yak build`
+1. `yak build` (Requires yak.exe in PATH)
 2. Update the distribution tag part of the `filename`
 
     rh6_35 => rh7
@@ -71,4 +71,4 @@ Collect the `.dll`, `.gha`, `manifest.yml` and `icon.png` in a folder and run th
 # Publish to Nuget
 
 1. Run `nuget pack` (Requires `nuget.exe` in PATH)
-2. Run `nuget push <NUPKG> <API_KEY> -Source https://api.nuget.org/v3/index.json`
+2. Run `nuget push <NUPKG>.nupkg <API_KEY> -Source https://api.nuget.org/v3/index.json`
