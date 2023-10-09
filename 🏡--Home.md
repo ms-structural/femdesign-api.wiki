@@ -1,1 +1,0 @@
-Welcome to the Alpaca4d wiki! Use the table of contents to navigate 👉
