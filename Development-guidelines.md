@@ -13,6 +13,37 @@ When starting work on a new milestone a new branch should be created from master
 ## Issue branch
 When starting work on a specific issue in this milestone a new branch should be created for the specific issue. The name of the branch should be relatable to the issue by adding issue number and maybe a short description. When the issue is closed and tested the issue branch can be merged into the milestone branch and the issue branch can be deleted.
 
+# Answering issues
+
+## Freshdesk
+1. if you solve an issue
+
+   edit the status to `Closed`
+
+2. if an issue needs some development
+
+   edit the status to `Waiting on Programmer`
+
+   open a github issue and notify the user linking the github link to the discourse thread
+
+   github issue should have a link to freshdesk to notify the user
+
+## Discourse
+
+1. if you solve an issue
+
+   edit the title adding [SOLVED]
+
+   add the optional tag `solved`
+
+2. if an issue needs some development
+
+   add the optional tag `waiting`
+
+   open a github issue and notify the user linking the github link to the discourse thread
+
+   github issue should have a link to discourse to notify the user
+
 # Grasshopper
 ## Updating existing components
 Updating existing Grasshopper components can be tricky - if not done properly even small changes will break component graphs that users have invested a lot of time creating. Note that even when only changing code inside the component the component might break user component graphs.
@@ -73,34 +104,3 @@ Collect the `.dll`, `.gha`, `manifest.yml` and `icon.png` in a folder and run th
 Open a terminal within FemDesign.Core folder and run the following:
 1. Run `nuget pack` (Requires `nuget.exe` in PATH)
 2. Run `nuget push <NUPKG>.nupkg <API_KEY> -Source https://api.nuget.org/v3/index.json`
-
-# Answering issues
-
-## Freshdesk
-1. if you solve an issue
-
-   edit the status to `Closed`
-
-2. if an issue needs some development
-
-   edit the status to `Waiting on Programmer`
-
-   open a github issue and notify the user linking the github link to the discourse thread
-
-   github issue should have a link to freshdesk to notify the user
-
-## Discourse
-
-1. if you solve an issue
-
-   edit the title adding [SOLVED]
-
-   add the optional tag `solved`
-
-2. if an issue needs some development
-
-   add the optional tag `waiting`
-
-   open a github issue and notify the user linking the github link to the discourse thread
-
-   github issue should have a link to discourse to notify the user
