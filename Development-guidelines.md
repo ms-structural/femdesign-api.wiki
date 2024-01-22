@@ -24,7 +24,7 @@ When starting work on a specific issue in this milestone a new branch should be 
 
    edit the status to `Waiting on Programmer`
 
-   open a github issue and notify the user linking the github link in the freshdesk thread. There is a properties panel on the right where we can set the github link as well
+   open a github issue and notify the user linking the github link in the freshdesk thread. Update the properties panel with the github link
 
    github issue should have a link to freshdesk to notify the user
 
@@ -43,6 +43,10 @@ When starting work on a specific issue in this milestone a new branch should be 
    open a github issue and notify the user linking the github link to the discourse thread
 
    github issue should have a link to discourse to notify the user
+
+## Github issue related to freshdesk/discourse
+
+The aim is to help the user within a time frame of maximum 2 month but the goal is to try to solve the issue within the current milestone. However, there are issues which requires Budapest to do some development. In such cases, we set the milestone to `Waiting for fd-developers`
 
 # Grasshopper
 ## Updating existing components
