@@ -83,8 +83,10 @@ Open a terminal within FemDesign.Core folder and run the following:
 
 2. if an issue needs some development
 
-   add the status to `Waiting on Programmer`
+   edit the status to `Waiting on Programmer`
+
    open a github issue and notify the user linking the github link to the discourse thread
+
    github issue should have a link to freshdesk to notify the user
 
 ## Discourse
@@ -92,10 +94,13 @@ Open a terminal within FemDesign.Core folder and run the following:
 1. if you solve an issue
 
    edit the title adding [SOLVED]
+
    add the optional tag `solved`
 
 2. if an issue needs some development
 
    add the optional tag `waiting`
+
    open a github issue and notify the user linking the github link to the discourse thread
+
    github issue should have a link to discourse to notify the user
