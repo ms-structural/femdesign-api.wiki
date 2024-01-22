@@ -24,7 +24,7 @@ When starting work on a specific issue in this milestone a new branch should be 
 
    edit the status to `Waiting on Programmer`
 
-   open a github issue and notify the user linking the github link to the freshdesk thread
+   open a github issue and notify the user linking the github link in the freshdesk thread. There is a properties panel on the right where we can set the github link as well
 
    github issue should have a link to freshdesk to notify the user
 
