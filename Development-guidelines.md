@@ -28,6 +28,8 @@ When starting work on a specific issue in this milestone a new branch should be 
 
    github issue should have a link to freshdesk to notify the user
 
+3. Issue that are on `Waiting on Customer` for more than 2 month can be closed
+
 ## Discourse
 
 1. if you solve an issue
