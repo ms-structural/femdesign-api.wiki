@@ -74,11 +74,17 @@ Open a terminal within FemDesign.Core folder and run the following:
 1. Run `nuget pack` (Requires `nuget.exe` in PATH)
 2. Run `nuget push <NUPKG>.nupkg <API_KEY> -Source https://api.nuget.org/v3/index.json`
 
-## Answering issues
+# Answering issues
 
-# Freshdesk
+## Freshdesk
+1. if you solve an issue
+   edit the status to `Closed`
+2. if an issue needs some development
+   add the status to `Waiting on Programmer`
+   open a github issue and notify the user linking the github link to the discourse thread
+   github issue should have a link to freshdesk to notify the user
 
-# Discourse
+## Discourse
 
 1. if you solve an issue
    edit the title adding [SOLVED]
