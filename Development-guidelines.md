@@ -93,7 +93,7 @@ When updating the major version all obsolete components should be removed.
 
 15. Send NewsLetter
 
-# Publish packages
+# Publishing
 
 ## Publish to Package Manager
 
