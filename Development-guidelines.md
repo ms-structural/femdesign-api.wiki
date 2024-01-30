@@ -93,7 +93,9 @@ When updating the major version all obsolete components should be removed.
 
 15. Send NewsLetter
 
-# Publish to Package Manager
+# Publish packages
+
+## Publish to Package Manager
 
 Collect the `.dll`, `.gha`, `manifest.yml` and `icon.png` in a folder and run the following command
 
@@ -105,7 +107,7 @@ Collect the `.dll`, `.gha`, `manifest.yml` and `icon.png` in a folder and run th
 
 3. `yak push <filename>.yak`
 
-# Publish to Nuget
+## Publish to Nuget
 
 Open a terminal within FemDesign.Core folder and run the following:
 1. Run `nuget pack` (Requires `nuget.exe` in PATH)
