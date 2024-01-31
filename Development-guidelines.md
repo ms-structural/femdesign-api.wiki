@@ -88,16 +88,17 @@ When updating the major version all obsolete components should be removed.
 10. Specify Target with **Master** as we have already merged the pull request
 11. Click Generate Release Notes
 12. Attach Grasshopper
-13. Publish to [Package Manager](https://github.com/strusoft/femdesign-api/wiki/Development-guidelines#publish-to-package-manager)
-14. Publish to [Nuget](https://github.com/strusoft/femdesign-api/wiki/Development-guidelines#publish-to-nuget)
-
-15. Send NewsLetter
+13. Attach C#
+14. Publish to [Package Manager](https://github.com/strusoft/femdesign-api/wiki/Development-guidelines#publish-to-package-manager)
+15. Publish to [Nuget](https://github.com/strusoft/femdesign-api/wiki/Development-guidelines#publish-to-nuget)
+16. Send NewsLetter
 
 # Publishing
 
 ## Publish to Package Manager
 
-Collect the `.dll`, `.gha`, `manifest.yml` and `icon.png` in a folder and run the following command
+Collect the `.dll`, `.gha`, `manifest.yml` and `icon.png` in a folder and run the following command.
+Update `manifest.yml`
 
 1. `yak build` (Requires yak.exe in PATH)
 2. Update the distribution tag part of the `filename`
