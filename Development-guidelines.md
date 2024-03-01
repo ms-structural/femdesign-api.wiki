@@ -113,3 +113,6 @@ Update `manifest.yml`
 Open a terminal within FemDesign.Core folder and run the following:
 1. Run `nuget pack` (Requires `nuget.exe` in PATH)
 2. Run `nuget push <NUPKG>.nupkg <API_KEY> -Source https://api.nuget.org/v3/index.json`
+
+NOTE
+<API_KEY> should be generated for FemDesign.core from nuget.org
